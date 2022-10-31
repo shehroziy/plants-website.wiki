@@ -1,0 +1,1 @@
+Plants website ti emdi dasturlashni o'rganayotganlar uchun boshlangich kod va dizayin
