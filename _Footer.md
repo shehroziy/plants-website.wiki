@@ -1,0 +1,1 @@
+# Loyihadan barcha foydalanishi mumkin
